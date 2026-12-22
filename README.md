@@ -5,7 +5,13 @@
 ![AI](https://img.shields.io/badge/AI--Assisted-UI%20%26%20Dashboard%20Design-6E56CF)
 
 - **Notebook:** [notebooks/data_cleaning_and_analysis](notebooks/data_cleaning_and_analysis)
-- **Power BI File:** [powerbi/ecommerce_dashboard](powerbi/ecommerce_dashboard)
+- ## Power BI Dashboard
+
+The interactive Power BI dashboard is available on Google Drive.
+
+📥 **[Download Power BI Dashboard Files](https://drive.google.com/drive/folders/1mveQh-7Z8iNaFAwCDA7DcLF652XpsJag?usp=drive_link)**
+
+> Download the PBIX file and open it using Power BI Desktop.
 
 ---
 
