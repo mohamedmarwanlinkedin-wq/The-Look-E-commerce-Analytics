@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/Python-Data%20Cleaning%20%26%20Feature%20Engineering-3776AB?logo=python&logoColor=white)
 ![AI](https://img.shields.io/badge/AI--Assisted-UI%20%26%20Dashboard%20Design-6E56CF)
 
-- **Notebook:** [notebooks/data_cleaning_and_analysis](notebooks/data_cleaning_and_analysis)
+- **Notebook:** [notebooks/data_cleaning_and_analysis.ipynb](notebooks/data_cleaning_and_analysis.ipynb)
 - ## Power BI Dashboard
 
 The interactive Power BI dashboard is available on Google Drive.
